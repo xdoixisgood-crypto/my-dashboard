@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-10-19T18:11:40+08:00",
+  "lastUpdated": "2026-12-07T18:00:00+08:00",
   "series": [
-    "Beyblade Burst",
-    "Beyblade X",
     "BX-49",
     "BXG-21",
+    "Beyblade Burst",
+    "Beyblade X",
     "CX-09",
     "CX-11",
     "CX-16",
@@ -15,446 +15,6 @@
     "UX-21"
   ],
   "data": [
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/01/05",
-      "googleTrendScore": 55,
-      "socialMentionCount": 8,
-      "avgPrice": 750,
-      "minPrice": 180,
-      "maxPrice": 1800,
-      "listingCount": 2500
-    },
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/02/05",
-      "googleTrendScore": 48,
-      "socialMentionCount": 6,
-      "avgPrice": 680,
-      "minPrice": 150,
-      "maxPrice": 1600,
-      "listingCount": 2000
-    },
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/03/05",
-      "googleTrendScore": 42,
-      "socialMentionCount": 5,
-      "avgPrice": 600,
-      "minPrice": 120,
-      "maxPrice": 1450,
-      "listingCount": 1700
-    },
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/04/05",
-      "googleTrendScore": 38,
-      "socialMentionCount": 4,
-      "avgPrice": 560,
-      "minPrice": 100,
-      "maxPrice": 1350,
-      "listingCount": 1400
-    },
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/05/25",
-      "googleTrendScore": 35,
-      "socialMentionCount": 4,
-      "avgPrice": 550,
-      "minPrice": 100,
-      "maxPrice": 1400,
-      "listingCount": 1300
-    },
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/06/01",
-      "googleTrendScore": 33,
-      "socialMentionCount": 3,
-      "avgPrice": 530,
-      "minPrice": 100,
-      "maxPrice": 1350,
-      "listingCount": 1250
-    },
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/06/08",
-      "googleTrendScore": 32,
-      "socialMentionCount": 3,
-      "avgPrice": 510,
-      "minPrice": 100,
-      "maxPrice": 1300,
-      "listingCount": 1180
-    },
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/06/15",
-      "googleTrendScore": 30,
-      "socialMentionCount": 3,
-      "avgPrice": 500,
-      "minPrice": 100,
-      "maxPrice": 1300,
-      "listingCount": 1100
-    },
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/06/22",
-      "googleTrendScore": 30,
-      "socialMentionCount": 3,
-      "avgPrice": 500,
-      "minPrice": 100,
-      "maxPrice": 1300,
-      "listingCount": 1100
-    },
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/06/23",
-      "googleTrendScore": 10,
-      "socialMentionCount": 5,
-      "avgPrice": 0,
-      "minPrice": 0,
-      "maxPrice": 0,
-      "listingCount": 0
-    },
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/06/24",
-      "googleTrendScore": 5,
-      "socialMentionCount": 1,
-      "avgPrice": 300,
-      "minPrice": 100,
-      "maxPrice": 500,
-      "listingCount": 5
-    },
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/06/24",
-      "googleTrendScore": 8,
-      "socialMentionCount": 2,
-      "avgPrice": 0,
-      "minPrice": 0,
-      "maxPrice": 0,
-      "listingCount": 0
-    },
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/06/25",
-      "googleTrendScore": 5,
-      "socialMentionCount": 3,
-      "avgPrice": 0,
-      "minPrice": 0,
-      "maxPrice": 0,
-      "listingCount": 0
-    },
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/06/25",
-      "googleTrendScore": 3,
-      "socialMentionCount": 1,
-      "avgPrice": 300,
-      "minPrice": 150,
-      "maxPrice": 600,
-      "listingCount": 10
-    },
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/06/26",
-      "googleTrendScore": 5,
-      "socialMentionCount": 2,
-      "avgPrice": 0,
-      "minPrice": 0,
-      "maxPrice": 0,
-      "listingCount": 0
-    },
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/06/27",
-      "googleTrendScore": 5,
-      "socialMentionCount": 1,
-      "avgPrice": 0,
-      "minPrice": 0,
-      "maxPrice": 0,
-      "listingCount": 0
-    },
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/06/30",
-      "googleTrendScore": 5,
-      "socialMentionCount": 0,
-      "avgPrice": 295,
-      "minPrice": 50,
-      "maxPrice": 500,
-      "listingCount": 25
-    },
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/06/30",
-      "googleTrendScore": 5,
-      "socialMentionCount": 0,
-      "avgPrice": 0,
-      "minPrice": 0,
-      "maxPrice": 0,
-      "listingCount": 0
-    },
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/06/30",
-      "googleTrendScore": 5,
-      "socialMentionCount": 0,
-      "avgPrice": 0,
-      "minPrice": 0,
-      "maxPrice": 0,
-      "listingCount": 0
-    },
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/06/30",
-      "googleTrendScore": 5,
-      "socialMentionCount": 0,
-      "avgPrice": 0,
-      "minPrice": 0,
-      "maxPrice": 0,
-      "listingCount": 0
-    },
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/07/28",
-      "googleTrendScore": 3,
-      "socialMentionCount": 0,
-      "avgPrice": 0,
-      "minPrice": 0,
-      "maxPrice": 0,
-      "listingCount": 0
-    },
-    {
-      "series": "Beyblade Burst",
-      "date": "2026/07/29",
-      "googleTrendScore": 3,
-      "socialMentionCount": 1,
-      "avgPrice": 500,
-      "minPrice": 200,
-      "maxPrice": 1200,
-      "listingCount": 5
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/01/05",
-      "googleTrendScore": 58,
-      "socialMentionCount": 5,
-      "avgPrice": 600,
-      "minPrice": 100,
-      "maxPrice": 3200,
-      "listingCount": 3000
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/02/05",
-      "googleTrendScore": 65,
-      "socialMentionCount": 7,
-      "avgPrice": 650,
-      "minPrice": 110,
-      "maxPrice": 3400,
-      "listingCount": 4000
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/03/05",
-      "googleTrendScore": 72,
-      "socialMentionCount": 10,
-      "avgPrice": 720,
-      "minPrice": 120,
-      "maxPrice": 3600,
-      "listingCount": 5000
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/04/05",
-      "googleTrendScore": 78,
-      "socialMentionCount": 12,
-      "avgPrice": 780,
-      "minPrice": 130,
-      "maxPrice": 3800,
-      "listingCount": 6000
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/05/25",
-      "googleTrendScore": 82,
-      "socialMentionCount": 12,
-      "avgPrice": 800,
-      "minPrice": 130,
-      "maxPrice": 3800,
-      "listingCount": 6800
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/06/01",
-      "googleTrendScore": 85,
-      "socialMentionCount": 15,
-      "avgPrice": 820,
-      "minPrice": 140,
-      "maxPrice": 3850,
-      "listingCount": 7200
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/06/08",
-      "googleTrendScore": 88,
-      "socialMentionCount": 18,
-      "avgPrice": 840,
-      "minPrice": 145,
-      "maxPrice": 3900,
-      "listingCount": 7800
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/06/15",
-      "googleTrendScore": 92,
-      "socialMentionCount": 22,
-      "avgPrice": 860,
-      "minPrice": 150,
-      "maxPrice": 3980,
-      "listingCount": 8300
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/06/22",
-      "googleTrendScore": 90,
-      "socialMentionCount": 20,
-      "avgPrice": 850,
-      "minPrice": 150,
-      "maxPrice": 3980,
-      "listingCount": 8500
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/06/23",
-      "googleTrendScore": 70,
-      "socialMentionCount": 50,
-      "avgPrice": 0,
-      "minPrice": 0,
-      "maxPrice": 0,
-      "listingCount": 0
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/06/24",
-      "googleTrendScore": 90,
-      "socialMentionCount": 60,
-      "avgPrice": 0,
-      "minPrice": 0,
-      "maxPrice": 0,
-      "listingCount": 0
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/06/24",
-      "googleTrendScore": 92,
-      "socialMentionCount": 40,
-      "avgPrice": 1500,
-      "minPrice": 350,
-      "maxPrice": 5980,
-      "listingCount": 200
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/06/25",
-      "googleTrendScore": 90,
-      "socialMentionCount": 150,
-      "avgPrice": 0,
-      "minPrice": 0,
-      "maxPrice": 0,
-      "listingCount": 0
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/06/25",
-      "googleTrendScore": 100,
-      "socialMentionCount": 28,
-      "avgPrice": 1500,
-      "minPrice": 350,
-      "maxPrice": 5990,
-      "listingCount": 200
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/06/26",
-      "googleTrendScore": 92,
-      "socialMentionCount": 55,
-      "avgPrice": 0,
-      "minPrice": 0,
-      "maxPrice": 0,
-      "listingCount": 0
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/06/27",
-      "googleTrendScore": 90,
-      "socialMentionCount": 80,
-      "avgPrice": 0,
-      "minPrice": 0,
-      "maxPrice": 0,
-      "listingCount": 0
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/06/30",
-      "googleTrendScore": 90,
-      "socialMentionCount": 110,
-      "avgPrice": 0,
-      "minPrice": 0,
-      "maxPrice": 0,
-      "listingCount": 0
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/06/30",
-      "googleTrendScore": 90,
-      "socialMentionCount": 110,
-      "avgPrice": 800,
-      "minPrice": 295,
-      "maxPrice": 5230,
-      "listingCount": 200
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/06/30",
-      "googleTrendScore": 90,
-      "socialMentionCount": 110,
-      "avgPrice": 0,
-      "minPrice": 0,
-      "maxPrice": 0,
-      "listingCount": 0
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/06/30",
-      "googleTrendScore": 90,
-      "socialMentionCount": 110,
-      "avgPrice": 0,
-      "minPrice": 0,
-      "maxPrice": 0,
-      "listingCount": 0
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/07/28",
-      "googleTrendScore": 92,
-      "socialMentionCount": 100,
-      "avgPrice": 0,
-      "minPrice": 0,
-      "maxPrice": 0,
-      "listingCount": 0
-    },
-    {
-      "series": "Beyblade X",
-      "date": "2026/07/29",
-      "googleTrendScore": 88,
-      "socialMentionCount": 55,
-      "avgPrice": 2200,
-      "minPrice": 360,
-      "maxPrice": 6200,
-      "listingCount": 100
-    },
     {
       "series": "BX-49",
       "date": "2026/06/27",
@@ -588,21 +148,21 @@
     {
       "series": "BXG-21",
       "date": "2026/06/25",
-      "googleTrendScore": 80,
-      "socialMentionCount": 50,
-      "avgPrice": 964,
-      "minPrice": 695,
-      "maxPrice": 1600,
-      "listingCount": 160
-    },
-    {
-      "series": "BXG-21",
-      "date": "2026/06/25",
       "googleTrendScore": 78,
       "socialMentionCount": 8,
       "avgPrice": 1014,
       "minPrice": 695,
       "maxPrice": 1959,
+      "listingCount": 160
+    },
+    {
+      "series": "BXG-21",
+      "date": "2026/06/25",
+      "googleTrendScore": 80,
+      "socialMentionCount": 50,
+      "avgPrice": 964,
+      "minPrice": 695,
+      "maxPrice": 1600,
       "listingCount": 160
     },
     {
@@ -684,6 +244,346 @@
       "minPrice": 600,
       "maxPrice": 1399,
       "listingCount": 12
+    },
+    {
+      "series": "Beyblade Burst",
+      "date": "2026/01/05",
+      "googleTrendScore": 55,
+      "socialMentionCount": 8,
+      "avgPrice": 750,
+      "minPrice": 180,
+      "maxPrice": 1800,
+      "listingCount": 2500
+    },
+    {
+      "series": "Beyblade Burst",
+      "date": "2026/02/05",
+      "googleTrendScore": 48,
+      "socialMentionCount": 6,
+      "avgPrice": 680,
+      "minPrice": 150,
+      "maxPrice": 1600,
+      "listingCount": 2000
+    },
+    {
+      "series": "Beyblade Burst",
+      "date": "2026/03/05",
+      "googleTrendScore": 42,
+      "socialMentionCount": 5,
+      "avgPrice": 600,
+      "minPrice": 120,
+      "maxPrice": 1450,
+      "listingCount": 1700
+    },
+    {
+      "series": "Beyblade Burst",
+      "date": "2026/04/05",
+      "googleTrendScore": 38,
+      "socialMentionCount": 4,
+      "avgPrice": 560,
+      "minPrice": 100,
+      "maxPrice": 1350,
+      "listingCount": 1400
+    },
+    {
+      "series": "Beyblade Burst",
+      "date": "2026/05/25",
+      "googleTrendScore": 35,
+      "socialMentionCount": 4,
+      "avgPrice": 550,
+      "minPrice": 100,
+      "maxPrice": 1400,
+      "listingCount": 1300
+    },
+    {
+      "series": "Beyblade Burst",
+      "date": "2026/06/01",
+      "googleTrendScore": 33,
+      "socialMentionCount": 3,
+      "avgPrice": 530,
+      "minPrice": 100,
+      "maxPrice": 1350,
+      "listingCount": 1250
+    },
+    {
+      "series": "Beyblade Burst",
+      "date": "2026/06/08",
+      "googleTrendScore": 32,
+      "socialMentionCount": 3,
+      "avgPrice": 510,
+      "minPrice": 100,
+      "maxPrice": 1300,
+      "listingCount": 1180
+    },
+    {
+      "series": "Beyblade Burst",
+      "date": "2026/06/15",
+      "googleTrendScore": 30,
+      "socialMentionCount": 3,
+      "avgPrice": 500,
+      "minPrice": 100,
+      "maxPrice": 1300,
+      "listingCount": 1100
+    },
+    {
+      "series": "Beyblade Burst",
+      "date": "2026/06/22",
+      "googleTrendScore": 30,
+      "socialMentionCount": 3,
+      "avgPrice": 500,
+      "minPrice": 100,
+      "maxPrice": 1300,
+      "listingCount": 1100
+    },
+    {
+      "series": "Beyblade Burst",
+      "date": "2026/06/24",
+      "googleTrendScore": 5,
+      "socialMentionCount": 1,
+      "avgPrice": 300,
+      "minPrice": 100,
+      "maxPrice": 500,
+      "listingCount": 5
+    },
+    {
+      "series": "Beyblade Burst",
+      "date": "2026/06/25",
+      "googleTrendScore": 5,
+      "socialMentionCount": 3,
+      "avgPrice": 0,
+      "minPrice": 0,
+      "maxPrice": 0,
+      "listingCount": 0
+    },
+    {
+      "series": "Beyblade Burst",
+      "date": "2026/06/25",
+      "googleTrendScore": 3,
+      "socialMentionCount": 1,
+      "avgPrice": 300,
+      "minPrice": 150,
+      "maxPrice": 600,
+      "listingCount": 10
+    },
+    {
+      "series": "Beyblade Burst",
+      "date": "2026/06/26",
+      "googleTrendScore": 5,
+      "socialMentionCount": 2,
+      "avgPrice": 0,
+      "minPrice": 0,
+      "maxPrice": 0,
+      "listingCount": 0
+    },
+    {
+      "series": "Beyblade Burst",
+      "date": "2026/06/27",
+      "googleTrendScore": 5,
+      "socialMentionCount": 1,
+      "avgPrice": 0,
+      "minPrice": 0,
+      "maxPrice": 0,
+      "listingCount": 0
+    },
+    {
+      "series": "Beyblade Burst",
+      "date": "2026/06/30",
+      "googleTrendScore": 5,
+      "socialMentionCount": 0,
+      "avgPrice": 295,
+      "minPrice": 50,
+      "maxPrice": 500,
+      "listingCount": 25
+    },
+    {
+      "series": "Beyblade Burst",
+      "date": "2026/06/30",
+      "googleTrendScore": 5,
+      "socialMentionCount": 0,
+      "avgPrice": 0,
+      "minPrice": 0,
+      "maxPrice": 0,
+      "listingCount": 0
+    },
+    {
+      "series": "Beyblade Burst",
+      "date": "2026/07/29",
+      "googleTrendScore": 3,
+      "socialMentionCount": 1,
+      "avgPrice": 500,
+      "minPrice": 200,
+      "maxPrice": 1200,
+      "listingCount": 5
+    },
+    {
+      "series": "Beyblade X",
+      "date": "2026/01/05",
+      "googleTrendScore": 58,
+      "socialMentionCount": 5,
+      "avgPrice": 600,
+      "minPrice": 100,
+      "maxPrice": 3200,
+      "listingCount": 3000
+    },
+    {
+      "series": "Beyblade X",
+      "date": "2026/02/05",
+      "googleTrendScore": 65,
+      "socialMentionCount": 7,
+      "avgPrice": 650,
+      "minPrice": 110,
+      "maxPrice": 3400,
+      "listingCount": 4000
+    },
+    {
+      "series": "Beyblade X",
+      "date": "2026/03/05",
+      "googleTrendScore": 72,
+      "socialMentionCount": 10,
+      "avgPrice": 720,
+      "minPrice": 120,
+      "maxPrice": 3600,
+      "listingCount": 5000
+    },
+    {
+      "series": "Beyblade X",
+      "date": "2026/04/05",
+      "googleTrendScore": 78,
+      "socialMentionCount": 12,
+      "avgPrice": 780,
+      "minPrice": 130,
+      "maxPrice": 3800,
+      "listingCount": 6000
+    },
+    {
+      "series": "Beyblade X",
+      "date": "2026/05/25",
+      "googleTrendScore": 82,
+      "socialMentionCount": 12,
+      "avgPrice": 800,
+      "minPrice": 130,
+      "maxPrice": 3800,
+      "listingCount": 6800
+    },
+    {
+      "series": "Beyblade X",
+      "date": "2026/06/01",
+      "googleTrendScore": 85,
+      "socialMentionCount": 15,
+      "avgPrice": 820,
+      "minPrice": 140,
+      "maxPrice": 3850,
+      "listingCount": 7200
+    },
+    {
+      "series": "Beyblade X",
+      "date": "2026/06/08",
+      "googleTrendScore": 88,
+      "socialMentionCount": 18,
+      "avgPrice": 840,
+      "minPrice": 145,
+      "maxPrice": 3900,
+      "listingCount": 7800
+    },
+    {
+      "series": "Beyblade X",
+      "date": "2026/06/15",
+      "googleTrendScore": 92,
+      "socialMentionCount": 22,
+      "avgPrice": 860,
+      "minPrice": 150,
+      "maxPrice": 3980,
+      "listingCount": 8300
+    },
+    {
+      "series": "Beyblade X",
+      "date": "2026/06/22",
+      "googleTrendScore": 90,
+      "socialMentionCount": 20,
+      "avgPrice": 850,
+      "minPrice": 150,
+      "maxPrice": 3980,
+      "listingCount": 8500
+    },
+    {
+      "series": "Beyblade X",
+      "date": "2026/06/24",
+      "googleTrendScore": 92,
+      "socialMentionCount": 40,
+      "avgPrice": 1500,
+      "minPrice": 350,
+      "maxPrice": 5980,
+      "listingCount": 200
+    },
+    {
+      "series": "Beyblade X",
+      "date": "2026/06/25",
+      "googleTrendScore": 100,
+      "socialMentionCount": 28,
+      "avgPrice": 1500,
+      "minPrice": 350,
+      "maxPrice": 5990,
+      "listingCount": 200
+    },
+    {
+      "series": "Beyblade X",
+      "date": "2026/06/25",
+      "googleTrendScore": 90,
+      "socialMentionCount": 150,
+      "avgPrice": 0,
+      "minPrice": 0,
+      "maxPrice": 0,
+      "listingCount": 0
+    },
+    {
+      "series": "Beyblade X",
+      "date": "2026/06/26",
+      "googleTrendScore": 92,
+      "socialMentionCount": 55,
+      "avgPrice": 0,
+      "minPrice": 0,
+      "maxPrice": 0,
+      "listingCount": 0
+    },
+    {
+      "series": "Beyblade X",
+      "date": "2026/06/27",
+      "googleTrendScore": 90,
+      "socialMentionCount": 80,
+      "avgPrice": 0,
+      "minPrice": 0,
+      "maxPrice": 0,
+      "listingCount": 0
+    },
+    {
+      "series": "Beyblade X",
+      "date": "2026/06/30",
+      "googleTrendScore": 90,
+      "socialMentionCount": 110,
+      "avgPrice": 0,
+      "minPrice": 0,
+      "maxPrice": 0,
+      "listingCount": 0
+    },
+    {
+      "series": "Beyblade X",
+      "date": "2026/06/30",
+      "googleTrendScore": 90,
+      "socialMentionCount": 110,
+      "avgPrice": 800,
+      "minPrice": 295,
+      "maxPrice": 5230,
+      "listingCount": 200
+    },
+    {
+      "series": "Beyblade X",
+      "date": "2026/07/29",
+      "googleTrendScore": 88,
+      "socialMentionCount": 55,
+      "avgPrice": 2200,
+      "minPrice": 360,
+      "maxPrice": 6200,
+      "listingCount": 100
     },
     {
       "series": "CX-09",
@@ -788,16 +688,6 @@
     {
       "series": "CX-09",
       "date": "2026/06/24",
-      "googleTrendScore": 50,
-      "socialMentionCount": 10,
-      "avgPrice": 1008,
-      "minPrice": 516,
-      "maxPrice": 1490,
-      "listingCount": 85
-    },
-    {
-      "series": "CX-09",
-      "date": "2026/06/24",
       "googleTrendScore": 20,
       "socialMentionCount": 3,
       "avgPrice": 963,
@@ -807,13 +697,13 @@
     },
     {
       "series": "CX-09",
-      "date": "2026/06/25",
-      "googleTrendScore": 55,
-      "socialMentionCount": 25,
-      "avgPrice": 766,
-      "minPrice": 469,
-      "maxPrice": 1099,
-      "listingCount": 80
+      "date": "2026/06/24",
+      "googleTrendScore": 50,
+      "socialMentionCount": 10,
+      "avgPrice": 1008,
+      "minPrice": 516,
+      "maxPrice": 1490,
+      "listingCount": 85
     },
     {
       "series": "CX-09",
@@ -823,6 +713,16 @@
       "avgPrice": 744,
       "minPrice": 469,
       "maxPrice": 1149,
+      "listingCount": 80
+    },
+    {
+      "series": "CX-09",
+      "date": "2026/06/25",
+      "googleTrendScore": 55,
+      "socialMentionCount": 25,
+      "avgPrice": 766,
+      "minPrice": 469,
+      "maxPrice": 1099,
       "listingCount": 80
     },
     {
@@ -1379,16 +1279,6 @@
       "series": "CX-18",
       "date": "2026/06/24",
       "googleTrendScore": 95,
-      "socialMentionCount": 50,
-      "avgPrice": 1500,
-      "minPrice": 950,
-      "maxPrice": 2490,
-      "listingCount": 200
-    },
-    {
-      "series": "CX-18",
-      "date": "2026/06/24",
-      "googleTrendScore": 95,
       "socialMentionCount": 17,
       "avgPrice": 1467,
       "minPrice": 480,
@@ -1397,13 +1287,13 @@
     },
     {
       "series": "CX-18",
-      "date": "2026/06/25",
+      "date": "2026/06/24",
       "googleTrendScore": 95,
-      "socialMentionCount": 110,
-      "avgPrice": 1591,
-      "minPrice": 1400,
-      "maxPrice": 1800,
-      "listingCount": 220
+      "socialMentionCount": 50,
+      "avgPrice": 1500,
+      "minPrice": 950,
+      "maxPrice": 2490,
+      "listingCount": 200
     },
     {
       "series": "CX-18",
@@ -1412,6 +1302,16 @@
       "socialMentionCount": 20,
       "avgPrice": 1517,
       "minPrice": 1280,
+      "maxPrice": 1800,
+      "listingCount": 220
+    },
+    {
+      "series": "CX-18",
+      "date": "2026/06/25",
+      "googleTrendScore": 95,
+      "socialMentionCount": 110,
+      "avgPrice": 1591,
+      "minPrice": 1400,
       "maxPrice": 1800,
       "listingCount": 220
     },
